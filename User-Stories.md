@@ -1,0 +1,200 @@
+<html>
+<body>
+<h1>Introduction</h1>
+<p>The following user stories should be implemented in the code.  Please work from the top, but if you are working with someone else and you are not pairing, please be aware that some are dependant on the earlier stories being completed.</p>
+<p>Please fix the bugs before moving onto the user stories.</p>
+<p>Each story has a story point estimation which gives an estimation of how complicated it will be to implement. (NB: This is not the same as the amount of time it will take to implement).
+
+<h1>Definition of Done</h1>
+
+<p>For each item the following things must be completed for the bug or user story to be marked as done.</p>
+
+<ul>
+    <li>Acceptance criteria are complete.</li>
+    <li>Automated tests run and code coverage is at least 75%</li>
+    <li>Final version has been demonstrated to a Kingfisher Engineer (but feel free to move on and demo later if they are busy).</li>
+</ul>
+
+<h1>Stories</h1>
+
+<table>
+    <tr>
+        <th>User Story </th>
+        <th>Technical Details </th>
+        <th>Acceptance Criteria </th>
+        <th>Points</th>
+    <tr>
+    <tr>
+        <td>As a customer I need to be able to move back and forwards through the catalogue so that I can see products I already looked at. </td>
+        <td>Implement a 'Previous' button. Similar to the next button should move the catalogue view back one page when clicked.</td>
+        <td><ul><li>Previous Button appears to the left of the next button.</li>
+                <li>Previous Button has the same colours, font and height as the Next button.</li>
+                <li>Clicking the previous button loads the previous item from the catalogue.</li>
+                <li>When on the first catalogue item clicking the previous button has no effect.</li>
+            </ul>
+        </td>
+        <td>1 </td>
+    </tr>
+    <tr>
+        <td>As a customer I need to be able to jump to the first product in the catalogue so that I can start looking at products from the beginning again. </td>
+        <td>Implement a 'First' button.When clicked it should move the catalogue back to the first item when clicked.</td>
+        <td>
+            <ul>
+                <li>First Button appears to the left of the previous button.</li>
+                <li>First Button has the same colours, font and height as the next button</li>
+                <li>Clicking the First button loads the first item from the catalogue.</li>
+                <li>When on the first catalogue item clicking the First button has no effect.</li>
+            </ul>
+        </td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>As a customer I need to be able to jump to the last product in the catalogue so that I can start looking at products from the end. </td>
+        <td>Implement a 'Last' button.When clicked it should move the catalogue back to the first item when clicked.</td>
+        <td>
+            <ul>
+                <li>Last Button appears to the right of the previous button.</li>
+                <li>Last Button has the same colours, font and height as the next button</li>
+                <li>Clicking the Last button loads the last item from the catalogue.</li>
+                <li>When on the Last catalogue item clicking the First button has no effect.</li>
+            </ul>
+        </td>
+        <td>1</td>
+    </tr>
+    <tr>
+        <td>As a customer I would like to view the details of my product with the picture on the left and the text on the right so that the view more compact and pleasing to the eye. </td>
+        <td>Modify the product details view so that it looks like this: <img src="https://github.com/KfWorkExp/WorkExpMaster/assets/135601378/830202c1-f802-4ee0-b010-3522bde8d0e9"/>
+ </td>
+        <td>
+            <ul>
+                <li>The image should be shown to the left of the descriptive text</li>
+                <li>The images should all be shown the same size (250px by 150px)The images should have a thin black border (1px) around them.</li>
+                <li>The Text describing each item should appear to the right of the picture in two columns.</li>
+                <li>The first column should include the name, size and department</li>
+                <li>The second column should include.</li>
+                <li>The first character after the label colon should appear in capitals (except for the price field).</li>
+            </ul>
+        </td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>As a customer I would like to decide how to view the list of products so that I can see them individually, in a list or in a gallery view. (View selector button) </td>
+        <td>Add a view dropdown button to the top right of the screen.  It should be placed under the banner and have options for 'Individual', 'List' & 'Gallery'.  When a different item on the button is selected the view should change to the selected type. </td>
+        <td><p>Note: This user story has been split, with the implementation of the Gallery and List views being on
+            separate stories.</p>
+            <ul>
+                <li> A dropdown button has been added to the top right of the screen. Underneath the banner, but above the product details.The dropdown should have 3 options</li>
+                <li>Individual - When selected this shows the current product details page.</li>
+                <li>List - When selected this should show a blank page with the word 'List View' in the middle of it.</li>
+                <li>Gallery - When selected this should show a blank page with the word 'Gallery View' in the middle of it.</li>
+            </ul>
+        </td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>As a customer I would like to decide how to view the list of products so that I can see them individually, in a list or in a gallery view. (List View) </td>
+        <td><p>Implement the functionality for the list view page. It should show a vertical list of all the products. They should appear one beneath the other with in a scrolled list with each row looking like the image below.</p>
+            <p>Clicking on the image should switch the view to the Product details page showing the details of the clicked item.</p> 
+            <img src="https://github.com/KfWorkExp/WorkExpMaster/assets/135601378/85aaf2f9-7053-4a61-bc5b-ec4577cd9d10" /> 
+        </td>
+        <td>
+            <p>Note: This user story has been split, with the implementation of the Gallery and List views being on separate stories.</p>
+            <ul>
+                <li>The blank 'list view' page should be replaced with a full implementation of the list view functionality.
+                <li></li>A scrollable list of all products should be displayed.The scrolling of the list should not scroll the page banner off the top of the screen.</li>
+            </ul>
+        </td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>As a customer I would like to decide how to view the list of products so that I can see them individually, in a list or in a gallery view. (Gallery View) </td>
+        <td>Implement the functionality for the gallery view page. It should show a grid of all the product photos. They should appear in rows of 4 within a scrolled list.Clicking on the image should switch the view to the Product details page showing the details of the clicked item.</td>
+        <td>
+            <p>Note: This user story has been split, with the implementation of the Gallery and List views being on separate stories.</p>
+            <ul>
+                <li>The blank 'gallery view' page should be replaced with a full implementation of the gallery view functionality.</li>
+                <li>A scrollable grid of all product pictures should be displayed.</li>
+                <li>There should be 4 pictures in a row.</li>
+                <li>Each picture should be (250px by 150px) in size with a 1px black border.</li>
+                <li>The scrolling of the list should not scroll the page banner off the top of the screen.</li>
+                <li>Hovering the mouse over the picture should display a tooltip with the information about the product in the following format name(size) - £ price</li>
+                <li>Clicking the picture should display the product details (aka the 'Individual view') for the clicked product.</li>
+            </ul>
+        </td>
+        <td>5</td>
+    </tr>
+    <tr>
+        <td>As a customer I would like the site to reopen with my previous view so that I can continue browsing where I left off. </td>
+        <td>Implement session storage and ensure that the view type (gallery, list, individual) is stored, together with the the product being viewed if the view type is individual.  When the page is closed and reopened it should return to its previous view. </td>
+        <td>When closed and reopened the page should show the view type previously shown.If the view type is individual the product previously being viewed should be displayed. </td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>As a customer I would like to be able to sort the catalogue by price, name and category so that I can find
+            what I need quickly. </td>
+        <td>Add a dropdown sort button to the right of the view change dropdown.  It should default to 'Name (a..z)'
+            and have the values 'Name (a..z)', 'Name (z..a)', 'Category (a..z)',  'Category (z..a)', 'Price
+            (high...low)', 'Price (low..high)'.  Changing the value of the dropdown should change the list sort (in all
+            views) </td>
+        <td>ul><li></li></ul></td>
+        <td><</td>
+    </tr>
+    <tr>
+        <td>filter by category, price </td>
+        <td></td>
+        <td><ul><li></li></ul></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>new data set with extra fields </td>
+        <td></td>
+        <td><ul><li></li></ul></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>add to basket button with basket page (includes basket button on menu bar) </td>
+        <td></td>
+        <td><ul><li></li></ul></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>ability to delete items from the basket </td>
+        <td></td>
+        <td><ul><li></li></ul></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>ability to edit the quantity of each item in the basket. </td>
+        <td></td>
+        <td><ul><li></li></ul></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>retain basket items if close and reopen page </td>
+        <td></td>
+        <td><ul><li></li></ul></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>add delivery (at £4.99 and free when basket goes over £25) </td>
+        <td></td>
+        <td><ul><li></li></ul></td>
+        <td></td>
+    </tr>
+    <tr>
+        <td>checkout process - form for billing and delivery address, credit card details (checkout button just pretends
+            to process payment) </td>
+        <td></td>
+        <td><ul><li></li></ul></td>
+        <td></td>
+    </tr>
+      <tr>
+        <td></td>
+        <td></td>
+        <td><ul><li></li></ul></td>
+        <td></td>
+    </tr>
+</table>
+
+</body>
+</html>
