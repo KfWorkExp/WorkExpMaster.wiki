@@ -1,6 +1,4 @@
-# Small Group Work Experience
-
-## Introduction
+## Introduction to Small Group Work Experience
 
 This document describes an exercise that can be used with a small group of students for work experience.
 
