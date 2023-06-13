@@ -1,6 +1,6 @@
 <html>
 <body>
-<h1>Bugs</h1><p>Please start by fixing the bugs in the existing code.</p>
+<h1>Bug List</h1>
 <table>
 <tr><th>Bug Title</th><th>Bug Description</th>
 <tr><td>There is a Typo 'Price' is Misspelled 'Proce'</td><td><img src="https://github.com/KfWorkExp/WorkExpMaster/assets/135601378/bbedf859-c539-4037-a433-228b4145c0ef"/></td></tr>
