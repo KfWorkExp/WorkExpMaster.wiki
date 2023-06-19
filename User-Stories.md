@@ -136,8 +136,16 @@
             and have the values 'Name (a..z)', 'Name (z..a)', 'Category (a..z)',  'Category (z..a)', 'Price
             (high...low)', 'Price (low..high)'.  Changing the value of the dropdown should change the list sort (in all
             views) </td>
-        <td>ul><li></li></ul></td>
-        <td><</td>
+        <td><ul>
+                <li>There should be a sort dropdown to the right of the change dropdown</li>
+                <li>It should be the same height and styling as the view change button, and line up vertically</li>
+                <li>The current sort method should be shown on the button</li>
+                <li>Clicking the button should show the following options (in this order):  'Name (a..z)', 'Name (z..a)', 'Category (a..z)',  'Category (z..a)', 'Price
+            (high...low)', 'Price (low..high)'</li>
+                <li>Selecting an item should re-sort the list in the selected order.</li>
+                <li>If I leave the page and come back it should remember which sort option I had selected and re-display it.</li>
+            </ul></td>
+        <td>5</td>
     </tr>
     <tr>
         <td>filter by category, price </td>
