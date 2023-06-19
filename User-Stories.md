@@ -147,11 +147,20 @@
             </ul></td>
         <td>5</td>
     </tr>
-    <tr>
-        <td>filter by category, price </td>
-        <td></td>
-        <td><ul><li></li></ul></td>
-        <td></td>
+<tr>
+        <td>As a customer I would like to be able to filter the catalogue by name so that I can find
+            what I need quickly. </td>
+        <td>Add a dropdown filter button to the right of the sort dropdown.  It should default to "All"
+            and have the unique set of values from the name field in the catalogue (don't hard code this).  Changing the value of the dropdown should filter the list to show only the products with that name (in all views) </td>
+        <td><ul>
+                <li>There should be a filter dropdown to the right of the sort dropdown</li>
+                <li>It should be the same height and styling as the view change button, and line up vertically</li>
+                <li>The current filter method should be shown on the button</li>
+                <li>Clicking the button should show a list of all values of 'name' from the catalogue, plus an 'All Products' option.</li>
+                <li>Selecting an item should filter the list to show only the items with the selected names.</li>
+                <li>If I leave the page and come back it should remember which sort option I had selected and re-display it.</li>
+            </ul></td>
+        <td>5</td>
     </tr>
     <tr>
         <td>new data set with extra fields </td>
