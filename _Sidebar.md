@@ -3,6 +3,7 @@
 * [Top Level Page](https://github.com/KfWorkExp/WorkExpMaster/wiki)
 * [Bug List](https://github.com/KfWorkExp/WorkExpMaster/wiki/Bugs)
 * [User Stories](https://github.com/KfWorkExp/WorkExpMaster/wiki/User-Stories)
+* [Extra Challenges](https://github.com/KfWorkExp/WorkExpMaster/wiki/Additional-Challenges)
 
 # Useful Links
 
