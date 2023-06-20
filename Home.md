@@ -1,8 +1,8 @@
 ## Introduction to Small Group Work Experience
 
-This document describes an exercise that can be used with a small group of students for work experience.
+This document describes an exercise that can be used with a small group of students for work experience.  It requires them to have access to a laptop, but not any login to the SSO or other company systems.   
 
-It requires them to have access to a laptop, but not any login to the Kingfisher SSO or systems. It is recommended that this page be exported as a PDF and given to them via a USB Stick.  The exercise gives the student a (buggy) framework for a React (JavaScript) website called 'Screwfix Junior'.  The website runs off a static datafile (rather than a backend service).  It compiles and runs but has several rather obvious bugs in it.  The students start with an orientation of how the code works, and then work to fix the bugs and then add new features to the side over their time on the project.  
+The exercise gives the student a (buggy) framework for a React (JavaScript) website called 'Screwfix Junior'.  The website runs off a static datafile (rather than a backend service).  It compiles and runs but has several rather obvious bugs in it.  The students start with an orientation of how the code works, and then work to fix the bugs and then add new features to the side over their time on the project.  
 
 This exercise is meant for small groups as it is likely that the students will need lots of assistance to get their code working.  It is recommended that each has a designated engineer to sit with who they can ask for assistance as they get going.
 
