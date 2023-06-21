@@ -163,44 +163,52 @@
         <td>5</td>
     </tr>
     <tr>
-        <td>new data set with extra fields </td>
+        <td>As the business owner I want to sell products from a larger catalogue so that I can make more profit</td>
+        <td>The larger catalogue and item pictures are in the attached zip file [Big Data.zip](https://github.com/KfWorkExp/WorkExpMaster/files/11815334/Big.Data.zip).  The catalogue should be switched out for the initial one and the pictures added to the images folder.  Check that all functionality previously added still works.
+</td>
+        <td><ul>
+               <li>The new larger catalogue is in use</li>
+               <li>All products have a working image</li>
+               <li>List mode shows all products from the new catalogue</li>
+               <li>Gallery mode shows all products from the new catalogue</li>
+               <li>Individual mode allows the users to move through all products in the new catalogue</li>
+               <li>Previously added sorts and filters show the new categories added and work correctly</li>
+            </ul>
+        </td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td></td>
         <td></td>
         <td><ul><li></li></ul></td>
         <td></td>
     </tr>
     <tr>
-        <td>add to basket button with basket page (includes basket button on menu bar) </td>
+        <td></td>
         <td></td>
         <td><ul><li></li></ul></td>
         <td></td>
     </tr>
     <tr>
-        <td>ability to delete items from the basket </td>
+        <td></td>
         <td></td>
         <td><ul><li></li></ul></td>
         <td></td>
     </tr>
     <tr>
-        <td>ability to edit the quantity of each item in the basket. </td>
+        <td></td>
         <td></td>
         <td><ul><li></li></ul></td>
         <td></td>
     </tr>
     <tr>
-        <td>retain basket items if close and reopen page </td>
+        <td></td>
         <td></td>
         <td><ul><li></li></ul></td>
         <td></td>
     </tr>
     <tr>
-        <td>add delivery (at £4.99 and free when basket goes over £25) </td>
         <td></td>
-        <td><ul><li></li></ul></td>
-        <td></td>
-    </tr>
-    <tr>
-        <td>checkout process - form for billing and delivery address, credit card details (checkout button just pretends
-            to process payment) </td>
         <td></td>
         <td><ul><li></li></ul></td>
         <td></td>
