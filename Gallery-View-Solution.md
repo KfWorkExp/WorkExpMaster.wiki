@@ -1,5 +1,7 @@
 The gallery view turned out to be more complicated than we expected.
-One solution is included below.  There will be other ways to do it.
+One solution is included below.  There will be other (probably more elegant) ways to do it.
+This is a basic solution that displays the images from the catalogue in rows of 4.
+Students will still need to add the tool tips and 'onClick' functionality to the images.
 
 ```javascript
 import React from 'react';
