@@ -4,6 +4,7 @@
 * [Bug List](https://github.com/KfWorkExp/WorkExpMaster/wiki/Bugs)
 * [User Stories](https://github.com/KfWorkExp/WorkExpMaster/wiki/User-Stories)
 * [Extra Challenges](https://github.com/KfWorkExp/WorkExpMaster/wiki/Additional-Challenges)
+* [Gallery View Solution](https://github.com/KfWorkExp/WorkExpMaster/wiki/Gallery-View-Solution)
 
 # Useful Links
 
