@@ -185,9 +185,10 @@
 <p>First if you made it this far, well done!</p>
 <p>If you are looking for something to do can I suggest the following</p>
 <ul>
-<li>I am guessing you might have skipped the unit testing.  This is really important.  Check the tests still pass, and then check your coverage gaps and add some in</li>
-<li>Can you write some additional user stories, for example for editing the catalogue, implementing product reviews and ratings (Ask to be a collaborator and then you can add them to the Wiki)</li>
-<li>Could you improve the styling of the site, its a bit clunky in its default state, how nice can you make it</li>
+    <li>I am guessing you might have skipped the unit testing.  This is really important.  Check the tests still pass, and then check your coverage gaps and add some in</li>
+    <li>Go back through all the stories and check your implementation meets <b>all</b> the acceptance criteria.</li>
+    <li>Can you write some additional user stories, for example for editing the catalogue, implementing product reviews and ratings (Ask to be a collaborator and then you can add them to the Wiki)</li>
+    <li>Could you improve the styling of the site, its a bit clunky in its default state, how nice can you make it</li>
 </ul>
-<p> Alternatively, tinker with the code and have some 'off piste' fun.</p>
+<p> Alternatively, tinker with the code and have some 'off piste' fun, see what you can make it do or just add in anything you like.</p>
 <p>If you want to try something completely different see https://www.codingame.com/</p>
