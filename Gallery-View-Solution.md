@@ -1,4 +1,5 @@
-Gallery View
+The gallery view turned out to be more complicated than we expected.
+One solution is included below.  There will be other ways to do it.
 
 ```javascript
 import React from 'react';
